@@ -124,6 +124,7 @@
 - [菜鸟国际 Cainiao](https://global.cainiao.com/) — 阿里旗下国际物流，跨境专线与海外仓，欧美与东南亚覆盖完善。
 - [顺丰国际 SF International](https://www.sf-international.com/) — 国际快递与跨境物流，时效与清关相对稳定。
 - [Shopify 关税和进口税设置指南](https://help.shopify.com/zh-CN/manual/international/duties-and-import-taxes) — 配置 HS Code、原产地与结账预收关税（DDP）的官方中文指南。
+- [海拔众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/#cost-calculator) — 按同一批订单测算中国直发与美国仓履约成本。
 
 ## 📢 出海营销与海外社媒投放
 
