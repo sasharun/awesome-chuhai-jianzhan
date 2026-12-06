@@ -136,7 +136,6 @@
 - [Amazon Global Selling](https://sell.amazon.com/global-selling) — 亚马逊全球开店官方资源，适合用 marketplace 验证市场、拓展站外销售渠道。
 - [Meta Ads Library](https://www.facebook.com/ads/library/) — 免费查看在投广告素材，竞品分析与创意灵感来源。
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) — 官方创意洞察平台，看爆款视频、热门音乐与趋势标签。
-- [Google Trends](https://trends.google.com/) — 免费搜索热度趋势工具，识别季节性与爆发需求，辅助选品与内容规划。
 - [Supermetrics](https://supermetrics.com/) — 跨平台广告数据聚合工具，把 Meta/Google/TikTok 数据汇入报表。
 
 ## 🌟 红人营销与内容种草
