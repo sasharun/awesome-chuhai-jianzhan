@@ -319,7 +319,7 @@ KOL / 微网红的真实内容与 UGC，是建立海外信任、提升转化的�
 
 > 先免费用：[查自己网站的谷歌排名](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan) · [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)（不用留资料）
 >
-> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)（48 小时内回复）· 📧 hello@modalcube.com · 💬 微信 gav1nq
+> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)（48 小时内回复）· 📧 qigaoxin@modalcube.com · 💬 微信 gav1nq
 
 建站与出海内容持续更新，欢迎扫码关注 👇
 
