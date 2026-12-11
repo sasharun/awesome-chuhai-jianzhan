@@ -1,26 +1,14 @@
 # 出海建站与品牌出海资源大全 | Awesome China Brand Going Global
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-chuhai-jianzhan?style=social)](https://github.com/sasharun/awesome-chuhai-jianzhan) ![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-chuhai-jianzhan?style=social)](https://github.com/sasharun/awesome-chuhai-jianzhan) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)
 
 > 一份面向**品牌出海 / 企业出海 / DTC 出海**团队与老板的精选资源清单。从**出海建站**方案、**2026 AI 智能体商务与关税/欧盟合规**、海外支付（Stripe / PayPal）与跨境物流海外仓，到**出海营销**、红人种草、选品供应链、本地化多语言，再到出海媒体、社区与工具栈——把中国品牌出海全链路要用到的工具、平台、教程、服务商与标杆案例，系统整理成一份长期更新的清单。
 
 ---
 
-## 📮 关于 & 建站服务
+## 📮 关于本清单
 
-我是 **Gavin**，**模酷科技（ModalCube）** 主理人，专注外贸出海建站。长期为做品牌出海、DTC 与跨境电商的团队/工厂搭建**外贸独立站、询盘站、工厂官网**，主力技术栈 **Next.js / Java**，熟悉海外支付接入、多语言本地化与 Google SEO。
-
-**我提供的服务：**
-- 🌐 外贸独立站 / DTC 品牌站搭建（Next.js / Java / Python）
-- 📩 外贸询盘站（B2B 询盘表单、邮件通知、CRM 对接）
-- 🏭 工厂官网 / 制造业出海站（产品库、案例、多语言）
-- 🔍 Google SEO 基础优化（站点结构、技术 SEO、Core Web Vitals）
-- 🈺 多语言 / 多市场本地化（i18n、多货币）
-- 🚀 Vercel / Cloudflare / 服务器部署与域名解析、CDN 加速
-
-> 📧 邮箱：xqi@live.com　💬 微信：gav1nq　🌐 作品集/案例：https://modalcube.com　📖 [外包建站避坑指南](https://modalcube.com/jianzhan-guide)
-
-下面是我整理的精选资源，长期更新。
+由 **Gavin**（[模酷科技 ModalCube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan) 主理人，做外贸站和谷歌 SEO）维护，长期更新。资源都能自己 DIY；想找人做，看文末 [需要人帮你做？](#-需要人帮你做)。
 
 ---
 
@@ -35,11 +23,11 @@
 
 ### 🧭 2026 品牌出海三个绕不开的变化
 
-| 变化 | 现状（截至 2026-11） | 对出海团队的实操影响 |
+| 变化 | 现状（截至 2026-12） | 对出海团队的实操影响 |
 |------|----------------------|----------------------|
-| **小包免税时代终结** | 美国 $800 de minimis 无限期暂停（2027-07 法定废除）；欧盟 2026-07 起取消 €150 免税并加征每件 €3 临时关税 | 纯低价直邮模型失效，**海外仓 + DDP 完税结账 + 提客单价**成为标配 |
-| **欧盟产品与环保合规收紧** | GPSR（EU 2023/988）线上强制展示制造商/欧代/当地语言警示；EmpCo 严查无依据环保宣传 | 独立站没有平台兜底，**商品页字段与合规文档必须自查补齐** |
-| **AI 智能体购物兴起** | ChatGPT / Gemini / Copilot 进入选品与结账链路，Shopify 推出 Catalog、Agentic Storefronts 与 UCP | 站点结构化数据（Schema / GTIN / 政策页）直接决定能否被 AI 推荐 |
+| **小包免税时代终结** | 美国 $800 de minimis 对所有国家无限期暂停（2025-08-29 起，CBP 2026-06-24 写入规章，2027-07-01 法定废除，[Federal Register](https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other)）；欧盟 2026-07-01 起取消 €150 免税，按**每个税则分类 €3** 收临时关税（不是按件数，暂定到 2028-07-01，[欧盟委员会](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)） | 纯低价直邮模型失效，**海外仓 + DDP 完税结账 + 提客单价**成为标配 |
+| **欧盟产品与环保合规收紧** | GPSR（EU 2023/988）线上强制展示制造商/欧代/当地语言警示；EmpCo（EU 2024/825）**2026-09-27 起已适用**，“环保”“绿色”“碳中和”这类笼统说法没有可验证证据就违规，商品页还要写清耐用性/可维修性等信息（[欧盟委员会](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en)） | 独立站没有平台兜底，**商品页字段与合规文档必须自查补齐** |
+| **AI 智能体购物兴起** | ChatGPT / Gemini / Copilot / Meta 进入选品与结账链路；Shopify 的 Agentic Storefronts 对合格店铺默认开启，[UCP](https://ucp.dev/) 开放协议由 Google、Shopify、Walmart 等多家共同制定 | 站点结构化数据（Schema / GTIN / 政策页）直接决定能否被 AI 推荐 |
 
 开源配套：[Next.js 外贸询盘 Starter](https://github.com/sasharun/nextjs-export-starter) · [询盘转化清单](https://github.com/sasharun/dulizhan-inquiry-checklist) · [外贸独立站清单](https://github.com/sasharun/awesome-waimao-dulizhan)
 
@@ -47,7 +35,7 @@
 
 ## 📑 目录
 
-- [📮 关于 & 建站服务](#-关于--建站服务)
+- [📮 关于本清单](#-关于本清单)
 - [⚡ 出海路径速查](#-出海路径速查先选赛道)
 - [🏗️ 出海建站方案与平台](#️-出海建站方案与平台)
 - [🛠️ 建站技术栈与部署](#️-建站技术栈与部署)
@@ -64,6 +52,7 @@
 - [❓ 常见问题(FAQ)](#-常见问题faq)
 - [🧰 补充资源包](#-补充资源包)
 - [🔗 相关清单](#-相关清单)
+- [🙋 需要人帮你做？](#-需要人帮你做)
 - [🤝 贡献](#-贡献)
 - [📈 Star History](#-star-history)
 - [📜 License](#-license)
@@ -82,7 +71,7 @@
 - [BigCommerce](https://www.bigcommerce.com/) — 面向中大型卖家的 SaaS 电商平台，开放 API、无交易抽佣，适合多渠道出海。
 - [WooCommerce](https://woocommerce.com/) — WordPress 官方电商插件，开源可控、插件丰富，自建独立站的高自由度方案。
 - [Webflow](https://webflow.com/) — 可视化拖拽建站，设计自由度高，适合品牌营销站与轻量电商。
-- 🌟 需要定制独立站 / 询盘站的，可以先看 [外包建站避坑指南](https://modalcube.com/jianzhan-guide) 和作品集 https://modalcube.com ，再决定方案。
+- 🌟 打算找人建站，先看免费的 [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)（20 页 PDF，报价、合同、验收怎么查）。
 
 ## 🛠️ 建站技术栈与部署
 
@@ -187,10 +176,12 @@ KOL / 微网红的真实内容与 UGC，是建立海外信任、提升转化的�
 - [TaxJar](https://www.taxjar.com/) — 美国销售税自动计算与申报工具，适合做美国市场的卖家。
 - [Stripe Tax](https://stripe.com/tax) — Stripe 内置税费自动计算与申报，适配 DTC 订阅与一次性收款。
 - [Stripe Atlas](https://stripe.com/atlas) — 面向全球创业者的美国公司设立工具，可处理 Delaware 公司、EIN 与基础法律文档。
+- [EmpCo 官方说明（欧盟委员会）](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en) — 反“漂绿”新规，2026-09-27 起适用，含官方 Q&A 入口。
 - [Green Claims Guard](https://apps.shopify.com/green-claims-guard) — 面向欧盟 EmpCo 环保宣传合规的 Shopify 应用，扫描商品与文案中的风险环保表述并导出带日期证据记录（提供 Free 计划）。
 - [Usercentrics](https://usercentrics.com/) — 同意管理平台（CMP），自动展示 Cookie Banner，满足 GDPR 合规。
 - [OneTrust](https://www.onetrust.com/) — 企业级隐私、同意管理、第三方风险与 AI 治理平台，适合多市场合规要求更高的团队。
-- [GDPR 官方信息站](https://gdpr.eu/) — 欧盟《通用数据保护条例》解读站，了解数据收集与隐私的基本红线。
+- [欧盟委员会数据保护官方页](https://commission.europa.eu/law/law-topic/data-protection_en) — GDPR 官方说明与指引入口。
+- [GDPR.eu](https://gdpr.eu/) — 通俗版 GDPR 解读与模板（由 Proton AG 运营，**非欧盟官方**，不构成法律意见）。
 - [Termly](https://termly.io/) — 在线生成隐私政策/Cookie 政策/服务条款，适合独立站快速配齐合规文档。
 
 ## 🈺 本地化与多语言
@@ -233,7 +224,7 @@ KOL / 微网红的真实内容与 UGC，是建立海外信任、提升转化的�
 
 ### 出海建站用什么程序/平台做比较好？
 
-没有唯一答案，取决于目标与团队能力：**追求全球生态与扩展性选 Shopify；追求低成本 + 中文后台选 SHOPLINE / Shoplazza；追求性能、SEO 与完全可控选 WordPress（WooCommerce）或 Next.js 自建。** DTC 品牌站重展示与营销，B2B 询盘站重表单与转化逻辑，二者侧重点不同。外包建站前可先看 [外包建站避坑指南](https://modalcube.com/jianzhan-guide)，拿不准选型也可以发我品类和目标市场帮你对比。
+没有唯一答案，取决于目标与团队能力：**追求全球生态与扩展性选 Shopify；追求低成本 + 中文后台选 SHOPLINE / Shoplazza；追求性能、SEO 与完全可控选 WordPress（WooCommerce）或 Next.js 自建。** DTC 品牌站重展示与营销，B2B 询盘站重表单与转化逻辑，二者侧重点不同。外包建站前可先看 [外包建站避坑指南](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)。
 
 ### 品牌出海做独立站还是上亚马逊 / TikTok Shop 等平台？
 
@@ -241,11 +232,11 @@ KOL / 微网红的真实内容与 UGC，是建立海外信任、提升转化的�
 
 ### 2026 美欧取消小额包裹免税后，DTC 独立站该怎么调整？
 
-核心是三件事：**① 算清完税成本**：给所有 SKU 配齐 HS Code 与原产地，结账端优先启用 DDP（完税交货），避免买家收货时被补税拒收；**② 调整物流模型**：高动销 SKU 尽早转北美/欧洲本地海外仓批量清关；**③ 提升客单与品牌溢价**：20–30 美元低毛利铺货已难覆盖清关与广告成本，组合套装、订阅复购或差异化品牌定位更抗周期。
+核心是三件事：**① 算清完税成本**：欧盟 €3 是按税则分类算的，同一订单同类商品多件只收一次，所以“一单多件同类”比“多单各一件”划算；给所有 SKU 配齐 HS Code 与原产地，结账端优先启用 DDP（完税交货），避免买家收货时被补税拒收；**② 调整物流模型**：高动销 SKU 尽早转北美/欧洲本地海外仓批量清关；**③ 提升客单与品牌溢价**：20–30 美元低毛利铺货已难覆盖清关与广告成本，组合套装、订阅复购或差异化品牌定位更抗周期。
 
 ### 出海独立站大概多少钱？需要多久上线？
 
-成本拆成三块：**域名 + SSL（几十到上百元/年）、托管/服务器（免费层到几百元/月）、建站本身（SaaS 月费，或定制开发的一次性费用）。** SaaS 平台（Shopify 等）起步快但有月费 + 抽佣；定制站前期投入高一些但长期更省、性能与 SEO 更好。一个标准的外贸独立站/询盘站，定制开发通常 1–3 周可上线，具体看页面量与功能复杂度。
+成本拆成三块：**域名 + SSL（几十到上百元/年）、托管/服务器（免费层到几百元/月）、建站本身（SaaS 月费，或定制开发的一次性费用）。** SaaS 平台（Shopify 等）起步快但有月费 + 抽佣；定制站前期投入高一些但长期更省、性能与 SEO 更好。定制站的周期主要看页面量、多语言和功能复杂度。一个公开报价参考：模酷标准外贸站 15,000 元含税、约 4 周上线（[明细](https://modalcube.com/waimao-jianzhan?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)）。
 
 ### 海外收款用 Stripe 还是 PayPal？中国公司怎么收款？
 
@@ -266,7 +257,8 @@ KOL / 微网红的真实内容与 UGC，是建立海外信任、提升转化的�
 ### 官方 / 稳定资源
 
 - [Shopify Dev Docs](https://shopify.dev/docs) · [Shopify Editions Fall '26](https://www.shopify.com/editions/fall2026) — 品牌站、应用、主题、Agentic Commerce 和 Headless 改造的官方能力边界。
-- [Universal Commerce Protocol (UCP)](https://ucp.dev/) — Shopify 与 Google 联合发布的智能体商务开放协议，提前了解 AI 购物结账标准。
+- [Universal Commerce Protocol (UCP)](https://ucp.dev/) — 智能体商务开放协议（Google、Shopify、Etsy、Walmart、Amazon、Microsoft 等共同制定，支持 MCP / A2A / AP2），提前了解 AI 购物结账标准。
+- [Shopify Agentic Storefronts 帮助文档](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts) — 各 AI 渠道（ChatGPT、Google AI 模式/Gemini、Copilot、Meta）的开通资格；不合格多半是 Catalog 资格或政策页没填全。
 - [Google 电商站最佳实践](https://developers.google.com/search/docs/specialty/ecommerce) — 商品数据、站点结构、分页和上线节奏的官方 SEO 建议。
 - [TikTok Ads Help Center](https://ads.tiktok.com/help/) — 出海投放、GMV Max、Lead Ads 和归因设置的官方参考。
 - [W3C WCAG Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/) — 做欧美市场时，落地页和表单的可访问性验收建议纳入流程。
@@ -290,6 +282,8 @@ KOL / 微网红的真实内容与 UGC，是建立海外信任、提升转化的�
 - [外贸独立站资源大全](https://github.com/sasharun/awesome-waimao-dulizhan)
 - [外贸 Google SEO 与询盘获客资源大全](https://github.com/sasharun/awesome-waimao-seo)
 - [工厂官网与制造业出海建站资源大全](https://github.com/sasharun/awesome-gongchang-website)
+- [工厂获客与制造业出海获客资源大全](https://github.com/sasharun/awesome-gongchang-huoke)
+- [找中国供应商与工厂核验资源大全](https://github.com/sasharun/awesome-china-supplier-sourcing)
 
 ---
 
@@ -313,11 +307,19 @@ KOL / 微网红的真实内容与 UGC，是建立海外信任、提升转化的�
 
 ---
 
-### 需要定制外贸站 / 询盘站 / 工厂站？
+## 🙋 需要人帮你做？
 
-如果你正在做品牌出海、DTC 或工厂出海，需要搭一个外贸独立站，欢迎找我聊。主力用 **Next.js** 做交付，可以先看作品集再决定。
+上面的资源够你自己搭起来。不想折腾的话，模酷可以帮你做，价格公开（以[官网](https://modalcube.com/waimao-jianzhan?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)为准）：
 
-> 📧 邮箱：xqi@live.com　💬 微信：gav1nq　🌐 作品集/案例：https://modalcube.com
+| 服务 | 价格 / 周期 |
+|---|---|
+| 标准外贸站（Next.js，英文，源码和账号归你） | 15,000 元含税，约 4 周上线 |
+| 老站技术整改 | 3,800 元 |
+| 谷歌 SEO（月报看 Search Console 数据，可随时停） | 2,000 元/月起 |
+
+> 先免费用：[查自己网站的谷歌排名](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan) · [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)（不用留资料）
+>
+> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-chuhai-jianzhan)（48 小时内回复）· 📧 hello@modalcube.com · 💬 微信 gav1nq
 
 建站与出海内容持续更新，欢迎扫码关注 👇
 
