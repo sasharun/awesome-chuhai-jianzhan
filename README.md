@@ -86,6 +86,7 @@
 - [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) — 免费无感验证码，用来防独立站注册与询盘表单垃圾提交。
 - [Namecheap](https://www.namecheap.com/) — 国际域名注册商，价格亲民、支持多种付款方式，出海建站常用。
 - [Porkbun](https://porkbun.com/) — 域名注册商，后缀全、价格透明，适合注册 `.com/.shop/.store` 等。
+- [Dotslug](https://dotslug.com/compare/cloudflare-vs-porkbun-vs-spaceship) — 为出海独立站选购域名时，对比不同注册商的首年价格、续费和三年总成本。
 - [Let's Encrypt](https://letsencrypt.org/) — 免费自动化 SSL 证书，给出海站点配 HTTPS 的标准选择。
 
 ## 💳 海外支付与收款
